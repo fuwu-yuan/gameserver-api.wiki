@@ -18,14 +18,14 @@
 
    **Required:**
  
-  `game=[string]` The game name
-  `version=[string]` The game version
-  `name=[string]` The game server name
+  `game=[string]` The game name<br />
+  `version=[string]` The game version<br />
+  `name=[string]` The game server name<br />
 
    **Optional:**
 
-  `description=[string]` Description of the server (default empty)
-  `limit=[integer]` Max number of connexion allowed (default 0: no limit)
+  `description=[string]` Description of the server (default empty)<br />
+  `limit=[integer]` Max number of connexion allowed (default 0: no limit)<br />
 
 * **Success Response:**
 
