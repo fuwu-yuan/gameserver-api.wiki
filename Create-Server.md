@@ -47,6 +47,7 @@
         "n_max_players": 8
       }
     }
+    ```
     <strike>{
       id : 12,
       game : "Kobbo",
@@ -57,7 +58,6 @@
       limit: 4,
       players: []
     }</strike>
-    ```
  
 * **Error Response:**
 
