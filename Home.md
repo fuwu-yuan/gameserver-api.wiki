@@ -1,6 +1,6 @@
 Welcome to the gameserver-api wiki!
 
-/!\\ This is a work in progress, when [[Create Server]] is called no server binary is physically launched and therefore when [[Shutdown Game Server]] is called no server binary is stopped. /!\\
+/!\\ This is a work in progress, when [[Create Server]] is called no server binary is physically launched and therefore when [[Shutdown Server]] is called no server binary is stopped. /!\\
 
 Lists of available routes:
 * [[Create Server]]
