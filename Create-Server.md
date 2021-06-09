@@ -48,7 +48,8 @@
       }
     }
     ```
-    <strike>```
+    Steve's format:
+    ```
     {
       id : 12,
       game : "Kobbo",
@@ -59,7 +60,7 @@
       limit: 4,
       players: []
     }
-    ```</strike>
+    ```
  
 * **Error Response:**
 
@@ -136,10 +137,10 @@
       dataType: "json",
       data: {
         game : "Kobbo",
-        ~~version~~game_version: "0.0.1",
+        game_version: "0.0.1",
         name: "My personal game",
         description: "Join my funny game!",
-        ~~limit~~n_max_players: 4
+        n_max_players: 4
       }
       success : function(r) {
         console.log(r);
