@@ -48,7 +48,8 @@
       }
     }
     ```
-    <strike>{
+    <strike>```
+    {
       id : 12,
       game : "Kobbo",
       version: "0.0.1",
@@ -57,7 +58,8 @@
       open: true,
       limit: 4,
       players: []
-    }</strike>
+    }
+    ```</strike>
  
 * **Error Response:**
 
