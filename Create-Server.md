@@ -1,6 +1,6 @@
 **Create Server**
 ----
-  Create a socket server and return data about newly opened server
+  This route creates a socket server and return data about newly opened server.
 
 * **URL**
 
