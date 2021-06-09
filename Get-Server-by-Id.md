@@ -1,6 +1,6 @@
-**Get All Servers**
+**Get Server by id**
 ----
-  This route returns a game running servers.
+  This route returns a game running server by its id.
 
 * **URL**
 
