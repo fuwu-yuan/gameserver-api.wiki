@@ -1,6 +1,6 @@
 **Get All Servers**
 ----
-  This route returns a list of all game running servers.
+  This route returns a list of all running game servers.
 
 * **URL**
 
