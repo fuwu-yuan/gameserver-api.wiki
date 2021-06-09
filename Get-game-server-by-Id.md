@@ -15,7 +15,7 @@
 *  **URL Params**
  
    **Required:**
- 
+
   `server-id=[string]` The server id<br />
 
 * **Data Params**
