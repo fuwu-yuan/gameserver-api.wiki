@@ -1,4 +1,4 @@
-**Get Get Game Server by game name & version**
+**Get Game Server by game name & version**
 ----
   This route returns a list of all running game servers filtered by game name & version.
 
