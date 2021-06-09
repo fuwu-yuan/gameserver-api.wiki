@@ -47,7 +47,7 @@
         "n_max_players": 8
       }
     }
-    ~~{
+    <del>{
       id : 12,
       game : "Kobbo",
       version: "0.0.1",
@@ -56,7 +56,7 @@
       open: true,
       limit: 4,
       players: []
-    }~~
+    }</del>
     ```
  
 * **Error Response:**
