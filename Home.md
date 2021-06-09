@@ -2,6 +2,6 @@ Welcome to the gameserver-api wiki!
 
 * [[Create Server]]
 * [[Get All Servers]]
-* [[Get Server by id]]
-* [[Get Server by game name & version]]
-* [[Shutdown Server]]
+* [[Get Game Server by id]]
+* [[Get Game Server by game name & version]]
+* [[Shutdown Game Server]]
