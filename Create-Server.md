@@ -1,6 +1,6 @@
 **Create Server**
 ----
-  This route creates a socket server and return data about newly opened server.
+  This route creates a socket server, save its informations to database and return those as json.
 
 * **URL**
 
