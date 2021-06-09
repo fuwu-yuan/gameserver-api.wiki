@@ -1,4 +1,4 @@
-**Shutdown Game Server**
+**Shutdown Server**
 ----
   This route creates shutdown a game server, free the port used and delete its informations from the database.
 
