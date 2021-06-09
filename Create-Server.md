@@ -4,7 +4,9 @@
 
 * **URL**
 
+  ```
   /gameserver-api/v1/room
+  ```
 
 * **Method:**
 
