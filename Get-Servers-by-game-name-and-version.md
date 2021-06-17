@@ -63,7 +63,7 @@
     {
       "statusCode": 500,
       "statusReason": "Internal Server Error",
-      "error": "The game server cannot be fetched"
+      "error": "A session to the database cannot be established" / "The game server cannot be fetched"
     }
     ```
 
