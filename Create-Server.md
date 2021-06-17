@@ -113,7 +113,7 @@
     {
       "statusCode": 500,
       "statusReason": "Internal Server Error",
-      "error": "The next available server id cannot be determined" / "The public IP cannot be determined (check status of simple-ip-service)" / "An available port cannot be determined" / "The game server cannot be created"
+      "error": "A session to the database cannot be established" / "The next available server id cannot be determined" / "The public IP cannot be determined (check status of simple-ip-service)" / "An available port cannot be determined" / "The game server cannot be created"
     }
     ```
 
